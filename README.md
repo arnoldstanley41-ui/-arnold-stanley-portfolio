@@ -1,19 +1,16 @@
-# Arnold Stanley Portfolio — Version 43
+# Arnold Stanley Portfolio — Version 47
 
-Version 43 is built directly from Version 42.
+Version 47 is built directly from Version 46.
 
 Changes made:
-- capitalised “Work” in the Academic Publication Work heading;
-- retained the April — June 2026 dates for the Invited Reviewer — IGI Global Project entry;
-- retained the Senior Editor position at IE International Policy Review, IE University, under Academic Publication Work;
-- retained Junior Research Analyst at Atlantis Capital Research under Professional Experience, covering the Legal & Compliance and Government & Public Sector research lines;
-- retained the removal of the IJALR migrant-labour publication;
-- retained all other Version 42 content, links, signature size and position, favicon, sitemap, redirects, layout, and black-and-gold design;
-- retained the seven-file deployment structure and single `favicon-48.png` setup;
-- retained the cache-clearing service worker and Netlify caching configuration used to reduce stale or partially loaded page versions;
-- kept the mobile gold hero background lightweight and CSS-based;
-- added no external fonts, entrance animations, additional favicon files, or new network dependencies;
-- kept all visible content available immediately without animation-dependent loading.
+- replaced Governance with Corporate Law in the line beneath the name and signature: International Law · Dispute Resolution · Corporate Law · Public Policy;
+- changed the GST presentation date from 24 Oct 2026 to 2026, matching the year-only format of the other presentation entries;
+- retained all other Version 46 text, dates, publications, fellowship entries, organisation credits, styling, layout, links, and signature;
+- retained the seven-file deployment structure;
+- retained the favicon, Netlify configuration, service worker, robots file, and sitemap without changes;
+- added no scripts, fonts, images, animations, or loading dependencies.
 
 Deployment:
-Upload the seven files from this folder to the root of the existing GitHub repository and replace the existing files with these exact names. Netlify will deploy `index.html` from the repository root.
+Extract the ZIP and upload the files directly to the root of the existing GitHub repository using their exact names. For individual full-package uploads, use this order: favicon-48.png, robots.txt, sitemap.xml, sw.js, netlify.toml, README.md, then index.html. Wait for the corresponding Netlify production deployment to be Published before checking the live site.
+
+Only index.html and README.md differ from Version 46. If Version 46 is already deployed, upload README.md first and index.html last. This content update does not change the existing page-loading or cache behaviour.
